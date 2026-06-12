@@ -1,0 +1,1238 @@
+{
+  "calendar_duplicates": [
+    {
+      "duplicate": true,
+      "reasons": {
+        "attendee_score": 0.7778,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.7429,
+        "time_delta_minutes": 30,
+        "time_score": 0.8,
+        "title_score": 0.5216
+      },
+      "record_a": "CAL-A5",
+      "record_b": "CAL-A6",
+      "score": 0.7659,
+      "source": "calendar"
+    }
+  ],
+  "evaluation": {
+    "cross_source": {
+      "labeled_pairs": [
+        {
+          "calendar_id": "CAL-A1",
+          "correct": true,
+          "crm_id": "CRM-1001",
+          "label": true,
+          "prediction": true,
+          "reasons": {
+            "cancelled_penalty": 0.0,
+            "client_score": 0.2857,
+            "date_delta_days": 0,
+            "date_score": 1.0,
+            "location_score": 0.9091,
+            "mode_score": 1.0,
+            "owner_score": 1.0,
+            "recurring_penalty": 0.0,
+            "time_delta_minutes": 0,
+            "time_score": 1.0,
+            "topic_score": 0.5491
+          },
+          "score": 0.7893
+        },
+        {
+          "calendar_id": "CAL-A2",
+          "correct": true,
+          "crm_id": "CRM-1002",
+          "label": true,
+          "prediction": true,
+          "reasons": {
+            "cancelled_penalty": 0.0,
+            "client_score": 0.2667,
+            "date_delta_days": 0,
+            "date_score": 1.0,
+            "location_score": 0.2609,
+            "mode_score": 0.0,
+            "owner_score": 1.0,
+            "recurring_penalty": 0.0,
+            "time_delta_minutes": 0,
+            "time_score": 1.0,
+            "topic_score": 0.532
+          },
+          "score": 0.7041
+        },
+        {
+          "calendar_id": "CAL-A7",
+          "correct": true,
+          "crm_id": "CRM-1006",
+          "label": true,
+          "prediction": true,
+          "reasons": {
+            "cancelled_penalty": 0.0,
+            "client_score": 0.0,
+            "date_delta_days": 0,
+            "date_score": 1.0,
+            "location_score": 1.0,
+            "mode_score": 1.0,
+            "owner_score": 1.0,
+            "recurring_penalty": 0.0,
+            "time_delta_minutes": 0,
+            "time_score": 1.0,
+            "topic_score": 0.3864
+          },
+          "score": 0.7157
+        },
+        {
+          "calendar_id": "CAL-A9",
+          "correct": true,
+          "crm_id": "CRM-1008",
+          "label": true,
+          "prediction": true,
+          "reasons": {
+            "cancelled_penalty": 0.0,
+            "client_score": 0.2857,
+            "date_delta_days": 0,
+            "date_score": 1.0,
+            "location_score": 1.0,
+            "mode_score": 1.0,
+            "owner_score": 1.0,
+            "recurring_penalty": 0.0,
+            "time_delta_minutes": 0,
+            "time_score": 1.0,
+            "topic_score": 0.68
+          },
+          "score": 0.817
+        },
+        {
+          "calendar_id": "CAL-A12",
+          "correct": true,
+          "crm_id": "CRM-1011",
+          "label": true,
+          "prediction": true,
+          "reasons": {
+            "cancelled_penalty": 0.0,
+            "client_score": 0.2222,
+            "date_delta_days": 0,
+            "date_score": 1.0,
+            "location_score": 0.6452,
+            "mode_score": 1.0,
+            "owner_score": 1.0,
+            "recurring_penalty": 0.0,
+            "time_delta_minutes": 0,
+            "time_score": 1.0,
+            "topic_score": 0.6213
+          },
+          "score": 0.7743
+        },
+        {
+          "calendar_id": "CAL-A15",
+          "correct": true,
+          "crm_id": "CRM-1014",
+          "label": true,
+          "prediction": true,
+          "reasons": {
+            "cancelled_penalty": 0.0,
+            "client_score": 0.2143,
+            "date_delta_days": 0,
+            "date_score": 1.0,
+            "location_score": 0.35,
+            "mode_score": 1.0,
+            "owner_score": 1.0,
+            "recurring_penalty": 0.0,
+            "time_delta_minutes": 0,
+            "time_score": 1.0,
+            "topic_score": 0.546
+          },
+          "score": 0.7424
+        },
+        {
+          "calendar_id": "CAL-A17",
+          "correct": true,
+          "crm_id": "CRM-1016",
+          "label": true,
+          "prediction": true,
+          "reasons": {
+            "cancelled_penalty": 0.0,
+            "client_score": 0.1176,
+            "date_delta_days": 0,
+            "date_score": 1.0,
+            "location_score": 1.0,
+            "mode_score": 1.0,
+            "owner_score": 1.0,
+            "recurring_penalty": 0.0,
+            "time_delta_minutes": 120,
+            "time_score": 0.35,
+            "topic_score": 0.5437
+          },
+          "score": 0.6661
+        },
+        {
+          "calendar_id": "CAL-A20",
+          "correct": true,
+          "crm_id": "CRM-1017",
+          "label": true,
+          "prediction": true,
+          "reasons": {
+            "cancelled_penalty": 0.0,
+            "client_score": 0.0769,
+            "date_delta_days": 0,
+            "date_score": 1.0,
+            "location_score": 0.3636,
+            "mode_score": 1.0,
+            "owner_score": 1.0,
+            "recurring_penalty": 0.0,
+            "time_delta_minutes": 0,
+            "time_score": 1.0,
+            "topic_score": 0.4994
+          },
+          "score": 0.7106
+        },
+        {
+          "calendar_id": "CAL-A8",
+          "correct": true,
+          "crm_id": "CRM-1001",
+          "label": false,
+          "prediction": false,
+          "reasons": {
+            "cancelled_penalty": 0.0,
+            "client_score": 0.2353,
+            "date_delta_days": 8,
+            "date_score": 0.0,
+            "location_score": 0.2727,
+            "mode_score": 0.0,
+            "owner_score": 1.0,
+            "recurring_penalty": 0.0,
+            "time_delta_minutes": 60,
+            "time_score": 0.35,
+            "topic_score": 0.54
+          },
+          "score": 0.343
+        },
+        {
+          "calendar_id": "CAL-A21",
+          "correct": true,
+          "crm_id": "CRM-1004",
+          "label": false,
+          "prediction": false,
+          "reasons": {
+            "cancelled_penalty": 0.0,
+            "client_score": 0.1667,
+            "date_delta_days": 12,
+            "date_score": 0.0,
+            "location_score": 0.1765,
+            "mode_score": 0.0,
+            "owner_score": 1.0,
+            "recurring_penalty": 0.0,
+            "time_delta_minutes": 150,
+            "time_score": 0.0,
+            "topic_score": 0.4048
+          },
+          "score": 0.2494
+        },
+        {
+          "calendar_id": "CAL-A16",
+          "correct": true,
+          "crm_id": "CRM-1008",
+          "label": false,
+          "prediction": false,
+          "reasons": {
+            "cancelled_penalty": 0.0,
+            "client_score": 0.2105,
+            "date_delta_days": 11,
+            "date_score": 0.0,
+            "location_score": 0.2,
+            "mode_score": 1.0,
+            "owner_score": 1.0,
+            "recurring_penalty": 0.0,
+            "time_delta_minutes": 120,
+            "time_score": 0.35,
+            "topic_score": 0.5128
+          },
+          "score": 0.3696
+        },
+        {
+          "calendar_id": "CAL-A3",
+          "correct": true,
+          "crm_id": "CRM-1006",
+          "label": false,
+          "prediction": false,
+          "reasons": {
+            "cancelled_penalty": 0.0,
+            "client_score": 0.0,
+            "date_delta_days": 3,
+            "date_score": 0.0,
+            "location_score": 0.2424,
+            "mode_score": 0.0,
+            "owner_score": 1.0,
+            "recurring_penalty": 0.0,
+            "time_delta_minutes": 420,
+            "time_score": 0.0,
+            "topic_score": 0.4474
+          },
+          "score": 0.2306
+        },
+        {
+          "calendar_id": "CAL-A19",
+          "correct": true,
+          "crm_id": "CRM-1009",
+          "label": false,
+          "prediction": false,
+          "reasons": {
+            "cancelled_penalty": 0.25,
+            "client_score": 0.0,
+            "date_delta_days": 9,
+            "date_score": 0.0,
+            "location_score": 0.4545,
+            "mode_score": 1.0,
+            "owner_score": 1.0,
+            "recurring_penalty": 0.0,
+            "time_delta_minutes": 300,
+            "time_score": 0.0,
+            "topic_score": 0.3484
+          },
+          "score": 0.0165
+        }
+      ],
+      "metrics": {
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 5,
+        "tp": 8
+      }
+    },
+    "intra_source_duplicates": {
+      "labeled_pairs": [
+        {
+          "correct": true,
+          "label": true,
+          "prediction": true,
+          "reasons": {
+            "attendee_score": 0.7778,
+            "date_delta_days": 0,
+            "date_score": 1.0,
+            "location_score": 0.7429,
+            "time_delta_minutes": 30,
+            "time_score": 0.8,
+            "title_score": 0.5216
+          },
+          "record_a": "CAL-A5",
+          "record_b": "CAL-A6",
+          "score": 0.7659,
+          "source": "calendar"
+        }
+      ],
+      "metrics": {
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 0,
+        "tp": 1
+      }
+    }
+  },
+  "matches": [
+    {
+      "calendar_id": "CAL-A9",
+      "crm_id": "CRM-1008",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2857,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.68
+      },
+      "score": 0.817
+    },
+    {
+      "calendar_id": "CAL-A1",
+      "crm_id": "CRM-1001",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2857,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.9091,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.5491
+      },
+      "score": 0.7893
+    },
+    {
+      "calendar_id": "CAL-A5",
+      "crm_id": "CRM-1005",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2308,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.7429,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.6415
+      },
+      "score": 0.7852
+    },
+    {
+      "calendar_id": "CAL-A16",
+      "crm_id": "CRM-1015",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2105,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.9091,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.5413
+      },
+      "score": 0.7745
+    },
+    {
+      "calendar_id": "CAL-A12",
+      "crm_id": "CRM-1011",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2222,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.6452,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.6213
+      },
+      "score": 0.7743
+    },
+    {
+      "calendar_id": "CAL-A22",
+      "crm_id": "CRM-1019",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.6222
+      },
+      "score": 0.7558
+    },
+    {
+      "calendar_id": "CAL-A15",
+      "crm_id": "CRM-1014",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2143,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.35,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.546
+      },
+      "score": 0.7424
+    },
+    {
+      "calendar_id": "CAL-A6",
+      "crm_id": "CRM-1005",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 30,
+        "time_score": 0.75,
+        "topic_score": 0.5518
+      },
+      "score": 0.7423
+    },
+    {
+      "calendar_id": "CAL-A13",
+      "crm_id": "CRM-1012",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2105,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.3077,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.5231
+      },
+      "score": 0.7353
+    },
+    {
+      "calendar_id": "CAL-A14",
+      "crm_id": "CRM-1013",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.4945
+      },
+      "score": 0.7341
+    },
+    {
+      "calendar_id": "CAL-A21",
+      "crm_id": "CRM-1018",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.1667,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.35,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.5231
+      },
+      "score": 0.7299
+    },
+    {
+      "calendar_id": "CAL-A7",
+      "crm_id": "CRM-1006",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.3864
+      },
+      "score": 0.7157
+    },
+    {
+      "calendar_id": "CAL-A20",
+      "crm_id": "CRM-1017",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0769,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.3636,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.4994
+      },
+      "score": 0.7106
+    },
+    {
+      "calendar_id": "CAL-A2",
+      "crm_id": "CRM-1002",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2667,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.2609,
+        "mode_score": 0.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.532
+      },
+      "score": 0.7041
+    },
+    {
+      "calendar_id": "CAL-A8",
+      "crm_id": "CRM-1007",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2353,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.35,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": null,
+        "time_score": 0.45,
+        "topic_score": 0.6025
+      },
+      "score": 0.6733
+    },
+    {
+      "calendar_id": "CAL-A17",
+      "crm_id": "CRM-1016",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.1176,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 120,
+        "time_score": 0.35,
+        "topic_score": 0.5437
+      },
+      "score": 0.6661
+    },
+    {
+      "calendar_id": "CAL-A4",
+      "crm_id": "CRM-1004",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.1818,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 300,
+        "time_score": 0.0,
+        "topic_score": 0.5821
+      },
+      "score": 0.6317
+    }
+  ],
+  "top_scores": [
+    {
+      "calendar_id": "CAL-A9",
+      "crm_id": "CRM-1008",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2857,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.68
+      },
+      "score": 0.817
+    },
+    {
+      "calendar_id": "CAL-A1",
+      "crm_id": "CRM-1001",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2857,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.9091,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.5491
+      },
+      "score": 0.7893
+    },
+    {
+      "calendar_id": "CAL-A5",
+      "crm_id": "CRM-1005",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2308,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.7429,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.6415
+      },
+      "score": 0.7852
+    },
+    {
+      "calendar_id": "CAL-A16",
+      "crm_id": "CRM-1015",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2105,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.9091,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.5413
+      },
+      "score": 0.7745
+    },
+    {
+      "calendar_id": "CAL-A12",
+      "crm_id": "CRM-1011",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2222,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.6452,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.6213
+      },
+      "score": 0.7743
+    },
+    {
+      "calendar_id": "CAL-A22",
+      "crm_id": "CRM-1019",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.6222
+      },
+      "score": 0.7558
+    },
+    {
+      "calendar_id": "CAL-A15",
+      "crm_id": "CRM-1014",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2143,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.35,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.546
+      },
+      "score": 0.7424
+    },
+    {
+      "calendar_id": "CAL-A6",
+      "crm_id": "CRM-1005",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 30,
+        "time_score": 0.75,
+        "topic_score": 0.5518
+      },
+      "score": 0.7423
+    },
+    {
+      "calendar_id": "CAL-A13",
+      "crm_id": "CRM-1012",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2105,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.3077,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.5231
+      },
+      "score": 0.7353
+    },
+    {
+      "calendar_id": "CAL-A14",
+      "crm_id": "CRM-1013",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.4945
+      },
+      "score": 0.7341
+    },
+    {
+      "calendar_id": "CAL-A21",
+      "crm_id": "CRM-1018",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.1667,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.35,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.5231
+      },
+      "score": 0.7299
+    },
+    {
+      "calendar_id": "CAL-A7",
+      "crm_id": "CRM-1006",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.3864
+      },
+      "score": 0.7157
+    },
+    {
+      "calendar_id": "CAL-A20",
+      "crm_id": "CRM-1017",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0769,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.3636,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.4994
+      },
+      "score": 0.7106
+    },
+    {
+      "calendar_id": "CAL-A2",
+      "crm_id": "CRM-1002",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2667,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.2609,
+        "mode_score": 0.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.532
+      },
+      "score": 0.7041
+    },
+    {
+      "calendar_id": "CAL-A8",
+      "crm_id": "CRM-1007",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.2353,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.35,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": null,
+        "time_score": 0.45,
+        "topic_score": 0.6025
+      },
+      "score": 0.6733
+    },
+    {
+      "calendar_id": "CAL-A17",
+      "crm_id": "CRM-1016",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.1176,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 120,
+        "time_score": 0.35,
+        "topic_score": 0.5437
+      },
+      "score": 0.6661
+    },
+    {
+      "calendar_id": "CAL-A4",
+      "crm_id": "CRM-1004",
+      "match": true,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.1818,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 300,
+        "time_score": 0.0,
+        "topic_score": 0.5821
+      },
+      "score": 0.6317
+    },
+    {
+      "calendar_id": "CAL-A19",
+      "crm_id": "CRM-1017",
+      "match": false,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.1,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.2353,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 300,
+        "time_score": 0.0,
+        "topic_score": 0.2335
+      },
+      "score": 0.5118
+    },
+    {
+      "calendar_id": "CAL-A18",
+      "crm_id": "CRM-1007",
+      "match": false,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.35,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.05,
+        "time_delta_minutes": null,
+        "time_score": 0.45,
+        "topic_score": 0.1574
+      },
+      "score": 0.5053
+    },
+    {
+      "calendar_id": "CAL-A10",
+      "crm_id": "CRM-1009",
+      "match": false,
+      "reasons": {
+        "cancelled_penalty": 0.25,
+        "client_score": 0.0,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 1.0,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.5167
+      },
+      "score": 0.4878
+    },
+    {
+      "calendar_id": "CAL-A7",
+      "crm_id": "CRM-1003",
+      "match": false,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.35,
+        "mode_score": 0.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.05,
+        "time_delta_minutes": 60,
+        "time_score": 0.35,
+        "topic_score": 0.2908
+      },
+      "score": 0.4729
+    },
+    {
+      "calendar_id": "CAL-A1",
+      "crm_id": "CRM-1019",
+      "match": false,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 22,
+        "date_score": 0.0,
+        "location_score": 0.7692,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.276
+      },
+      "score": 0.4231
+    },
+    {
+      "calendar_id": "CAL-A22",
+      "crm_id": "CRM-1001",
+      "match": false,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 22,
+        "date_score": 0.0,
+        "location_score": 0.8571,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.1913
+      },
+      "score": 0.4139
+    },
+    {
+      "calendar_id": "CAL-A1",
+      "crm_id": "CRM-1004",
+      "match": false,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 3,
+        "date_score": 0.0,
+        "location_score": 0.6667,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.2503
+      },
+      "score": 0.4126
+    },
+    {
+      "calendar_id": "CAL-A22",
+      "crm_id": "CRM-1004",
+      "match": false,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 19,
+        "date_score": 0.0,
+        "location_score": 0.7037,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.2099
+      },
+      "score": 0.4079
+    },
+    {
+      "calendar_id": "CAL-A5",
+      "crm_id": "CRM-1020",
+      "match": false,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 16,
+        "date_score": 0.0,
+        "location_score": 0.5581,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.2201
+      },
+      "score": 0.4009
+    },
+    {
+      "calendar_id": "CAL-A19",
+      "crm_id": "CRM-1019",
+      "match": false,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 4,
+        "date_score": 0.0,
+        "location_score": 0.4706,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.249
+      },
+      "score": 0.4006
+    },
+    {
+      "calendar_id": "CAL-A19",
+      "crm_id": "CRM-1004",
+      "match": false,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 15,
+        "date_score": 0.0,
+        "location_score": 0.3,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.2663
+      },
+      "score": 0.3933
+    },
+    {
+      "calendar_id": "CAL-A19",
+      "crm_id": "CRM-1001",
+      "match": false,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 18,
+        "date_score": 0.0,
+        "location_score": 0.5714,
+        "mode_score": 1.0,
+        "owner_score": 1.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 0,
+        "time_score": 1.0,
+        "topic_score": 0.1659
+      },
+      "score": 0.3925
+    },
+    {
+      "calendar_id": "CAL-A11",
+      "crm_id": "CRM-1006",
+      "match": false,
+      "reasons": {
+        "cancelled_penalty": 0.0,
+        "client_score": 0.0,
+        "date_delta_days": 0,
+        "date_score": 1.0,
+        "location_score": 0.35,
+        "mode_score": 0.4,
+        "owner_score": 0.0,
+        "recurring_penalty": 0.0,
+        "time_delta_minutes": 120,
+        "time_score": 0.35,
+        "topic_score": 0.2479
+      },
+      "score": 0.3916
+    }
+  ]
+}

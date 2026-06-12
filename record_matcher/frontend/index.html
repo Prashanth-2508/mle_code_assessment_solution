@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"n    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Record Matcher Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header>
+        <div class="hero">
+          <h1>Record Matcher Dashboard</h1>
+          <p>Inspect CRM/calendar match predictions, duplicates, and score lookups from the built-in API.</p>
+        </div>
+      </header>
+
+      <main>
+        <section class="panel short-panel" id="health-panel">
+          <div class="panel-header">
+            <h2>Service Health</h2>
+            <button id="refresh-health">Refresh</button>
+          </div>
+          <div class="panel-body">
+            <p id="health-status">Loading...</p>
+          </div>
+        </section>
+
+        <section class="panel" id="matches-panel">
+          <div class="panel-header">
+            <h2>Top Matches</h2>
+            <button id="refresh-matches">Reload</button>
+          </div>
+          <div class="panel-body">
+            <div id="matches-container"></div>
+          </div>
+        </section>
+
+        <section class="panel" id="duplicates-panel">
+          <div class="panel-header">
+            <h2>Calendar Duplicates</h2>
+            <button id="refresh-duplicates">Reload</button>
+          </div>
+          <div class="panel-body">
+            <div id="duplicates-container"></div>
+          </div>
+        </section>
+
+        <section class="panel" id="lookup-panel">
+          <div class="panel-header">
+            <h2>Score Lookup</h2>
+          </div>
+          <div class="panel-body lookup-form">
+            <label>
+              CRM ID
+              <input type="text" id="crm-id" placeholder="CRM-1001" />
+            </label>
+            <label>
+              Calendar ID
+              <input type="text" id="calendar-id" placeholder="CAL-A1" />
+            </label>
+            <button id="lookup-score">Check Score</button>
+            <pre id="lookup-output" class="json-output">Enter a CRM ID and Calendar ID, then click Check Score.</pre>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="/script.js"></script>
+  </body>
+</html>
