@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+
+# Streamlit cache
+.streamlit/
+
+# Outputs and local data
+outputs/
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+.DS_Store
